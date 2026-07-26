@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Diário Escolar Digital",
+  "description": "Sistema completo de diário escolar, lançamento de notas, recuperação paralela/final e ata de resultados finais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
